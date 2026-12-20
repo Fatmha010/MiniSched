@@ -10,6 +10,7 @@ struct PcbEntry {
   int job_id;
   int state;
   int arrival_time;
+  int burst_time;
   int remaining_time;
 };
 
